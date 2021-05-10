@@ -1,4 +1,4 @@
-# Redcraft Website Wiki!
+# Article architecture in database
 
 ## Database
 
@@ -14,7 +14,7 @@
 ## API
 
 ### _Get article list_
-- Route : `https://redcraft.org/api/v1/articles`
+- Route: `https://redcraft.org/api/v1/articles`
 - Method: GET
 
 #### Query parametres
