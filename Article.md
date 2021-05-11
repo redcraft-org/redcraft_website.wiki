@@ -3,7 +3,7 @@
 ## Database
 
 ### Conceptual schema
-![Conceptual schema](https://user-images.githubusercontent.com/32349475/117708864-3a065080-b1c8-11eb-9713-c4a2cbd298cd.png)
+![Conceptual schema](https://user-images.githubusercontent.com/32349475/117738708-997a5580-b1f4-11eb-8bfa-ccadb7415568.png)
 
 ### Constraint
 - Article: id_article & #language_id, unique.
