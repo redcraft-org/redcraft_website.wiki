@@ -6,8 +6,8 @@
 ![Conceptual schema](https://user-images.githubusercontent.com/32349475/118190723-6d9ce100-b43b-11eb-83fd-891472503c83.png)
 
 ### Constraint
-- Article: id_article & #language_id, unique.
-- LocalizedCategory: #category_id & #language_id, unique.
+- Article: (id_article, #language_id), unique.
+- LocalizedCategory: (#category_id, #language_id), unique.
 - Category: code, unique.
 - Language: short_name, unique.
 
